@@ -1,0 +1,8 @@
+Hi opencode, I will put changes I made here
+
+What I did:
+	fly_time=0.18*attack_anim_scale => fly_time=0.5*attack_anim_scale
+
+Not yet: Teeth => Tooth
+Not yet: Price=Rarity*2 => Price=Rarity*4
+Not yet: Enemy names will have a huge change

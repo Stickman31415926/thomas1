@@ -1,0 +1,29 @@
+Name,Blood,Strength,Special,Rarity
+Wood Spike,2,1,,Common
+Glass,1,2,,Common
+Dust,1,1,,Common
+Knife,2,3,Piercing,Boss
+Poison Ivy,3,1,Attack inflict Poison 1,Common
+Tripwire,2,1,Attack inflict Stunned,Common
+Snake,5,2,Attack inflict Poison 1,Boss
+Drown,3,2,Attack inflict Weak 2,Elite
+Fever,3,1,"Attack inflict Weak 1, doesn’t stack
+When on board, all gain Healthy 1",Elite
+Paper Cut,2,2,,Common
+Blade,1,1,Sweeping,Common
+Burn,2,2,,Common
+Shock,2,1,"Piercing
+Attack inflict Stunned",Common
+Infection,3,1,All adjacent units inflict Poison 1 when attacking,Elite
+Stress,2,1,Gain Healthy 1 for each adjacent Stress,Common
+Grief,5,0,Retaliate 1,Elite
+Exhaust,3,2,Attack inflict Stunned,Elite
+Cancer I,10,1,Healing 1,Boss
+Car Crash,2,4,Ripping,Elite
+Earthquake,4,3,Sweeping,Elite
+Despair,2,1,"Attack disables random positive stat for 1 turn
+Gain Healthy 1 for each adjacent Stress",Common
+Alcohol,3,1,Attack inflict Weak 1,Common
+Suicide,4,2,Retaliate 3,Elite
+Cancer II,30,2,Healing 1,Boss
+Death,50,3,,Boss
